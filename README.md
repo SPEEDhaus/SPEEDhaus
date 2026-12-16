@@ -15,7 +15,7 @@ SPEEDhaus is a European and exotic car repair shop. The AI Search Visibility Aud
 **Missed call text back for auto repair shops: when nobody answers, it sends one text back to the caller from your shop's number, and you get an alert.** Every inbound text is logged and forwarded to you, STOP and HELP are honored, and you get a daily lead summary. It runs on your own Twilio account and starts in dry run, so nothing is sent until you go live. Some callers, like blocked or landline numbers, can't receive a text. Live texting needs carrier verification (10DLC or toll-free verification), which can take days and may be denied; dry run works without it.
 
 ### AI Shop Team Starter kit
-**Turns an AI assistant you already use into one draft-only helper for lead replies, follow-ups and review asks, or social posts.** You approve, edit or reject every draft, and nothing goes out without your yes. It includes ready-to-paste instructions for three starter bots, a rules sheet, and a weekly check that suggests one change for you to approve; it does not auto-change prompts or send anything.
+**Turns an AI assistant you already use into one draft-only helper for lead replies, follow-ups and review asks, or social posts.** You approve, edit or reject every draft, and nothing goes out without your yes. Before you sponsor, check that your assistant accepts custom instructions or pasted prompts; if it cannot, this kit will not work for you. It includes ready-to-paste instructions for three starter bots, a rules sheet, and a weekly check that suggests one change for you to approve; it does not auto-change prompts or send anything.
 
 ## Why these kits are different
 - **Built by a working shop,** from a check, a setup and a method we use ourselves (see the note under the title).
@@ -28,8 +28,8 @@ SPEEDhaus is a European and exotic car repair shop. The AI Search Visibility Aud
 - AI Search Visibility Audit kit: passed its offline self-test. The OpenAI automatic route is beta and has not been tested against the live OpenAI API.
 - AI Shop Team Starter kit: the weekly check script passed its offline self-test on an example log. The prompts have not been tested on any named AI assistant.
 
-## Sponsor to get access
-Each kit lives in a private repository. Sponsor SPEEDhaus on GitHub at the tier for the kit you want to get access to that kit's repository. See the tiers and access terms on our Sponsors page.
+## Sponsor for a kit
+Each kit lives in a private repository. Sponsor SPEEDhaus on GitHub at the tier for the kit you want. How access to a kit's repository is given is shown on our Sponsors page once it has been tested.
 
 ## FAQ
 
